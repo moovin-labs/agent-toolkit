@@ -2,8 +2,8 @@
 name: moovin-mcp
 description:
   Consulta dados e atualiza informações nos serviços da Moovin pelo MCP. Use para pedidos
-  como consultar conversas, contatos e integrações ou fazer alterações nas contas do
-  usuário.
+  como listar contas, descobrir operações disponíveis e trabalhar com integrações
+  ou serviços da plataforma.
 ---
 
 # Usar a Moovin pelo MCP
@@ -12,6 +12,9 @@ Use a conexão MCP configurada no assistente. O nome das ferramentas pode ter um
 identifique `list_accounts`, `get_context`, `list_services`, `search_operations`,
 `get_operation`, `call_read` e `call_write` pelos seus nomes. `call_write` só está
 disponível quando o servidor permite alterações.
+
+Para atendimentos, contatos, agentes e bases de conhecimento do Desk, inclusive
+artigos com imagens e arquivos do DAM, use [moovin-desk](../moovin-desk/SKILL.md).
 
 Para consultar pedidos de venda, inclusive itens, histórico, pagamentos e entregas,
 use [moovin-orders](../moovin-orders/SKILL.md). Esse fluxo é somente de leitura.

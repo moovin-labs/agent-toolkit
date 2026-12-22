@@ -18,6 +18,9 @@ agent-toolkit/
         ├── .mcp.json
         ├── README.md
         └── skills/
+            ├── moovin-desk/
+            │   ├── SKILL.md
+            │   └── references/
             ├── moovin-hub/
             │   ├── SKILL.md
             │   └── references/

@@ -90,6 +90,7 @@ continua usando essa conta até você pedir para trocá-la.
 Você também pode experimentar:
 
 - “O que posso consultar sobre meus atendimentos?”
+- “Na Loja Exemplo, transforme este PDF em um artigo interno na base de conhecimento do Desk.”
 - “Encontre o contato pelo e-mail que vou informar.”
 - “Quais serviços da Moovin estão disponíveis?”
 - “Na Loja Exemplo, ajuste as cores do tema e mostre o preview no final.”
@@ -101,6 +102,9 @@ e as skills:
 
 - [moovin-mcp](plugins/moovin/skills/moovin-mcp/SKILL.md): identifica suas contas,
   encontra as ações disponíveis e confere os resultados dos pedidos.
+- [moovin-desk](plugins/moovin/skills/moovin-desk/SKILL.md) gerencia atendimentos,
+  contatos e agentes de IA. Cria e revisa artigos com imagens e arquivos nas
+  bases de conhecimento e permite conferir a prévia antes de publicar.
 - [moovin-orders](plugins/moovin/skills/moovin-orders/SKILL.md) consulta pedidos de
   venda, histórico, pagamentos, entregas e totais em modo somente leitura.
 - [moovin-products](plugins/moovin/skills/moovin-products/SKILL.md) gerencia produtos e

@@ -30,6 +30,8 @@ Experimente pedir:
 - “Liste minhas contas disponíveis na Moovin.”
 - “O que posso consultar sobre meus atendimentos?”
 - “Mostre as conversas abertas da Loja Exemplo.”
+- “Na Loja Exemplo, crie um rascunho na Central de Ajuda com esta imagem e um link
+  para baixar a tabela de tamanhos em PDF. Mostre a prévia.”
 - “Na Loja Exemplo, qual é o status do pedido de número 12345?”
 - “Na Loja Exemplo, qual é o preço do SKU CAM-AZ-M e quanto há em cada centro de distribuição?”
 - “Na Loja Exemplo, por que o pedido 12345 do marketplace falhou na sincronização?”
@@ -38,6 +40,12 @@ Experimente pedir:
 Substitua “Loja Exemplo” pelo nome de uma das suas contas. A skill
 [`moovin-mcp`](skills/moovin-mcp/SKILL.md) orienta o assistente a escolher as ferramentas,
 consultar os parâmetros e conferir o resultado de cada pedido.
+
+A skill [`moovin-desk`](skills/moovin-desk/SKILL.md) gerencia atendimentos,
+contatos, agentes de IA e bases de conhecimento. Você pode transformar documentos
+em artigos, incluir imagens e arquivos e revisar a prévia antes de publicar.
+Arquivos enviados ao DAM com acesso público ficam acessíveis pelo link desde
+o envio, mesmo com o artigo em rascunho.
 
 A skill [`moovin-orders`](skills/moovin-orders/SKILL.md) consulta pedidos de venda,
 histórico, pagamentos, entregas e resumos de vendas em modo somente leitura.
