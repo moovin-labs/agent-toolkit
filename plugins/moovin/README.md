@@ -42,7 +42,7 @@ consultar os parâmetros e conferir o resultado de cada pedido.
 A skill [`moovin-orders`](skills/moovin-orders/SKILL.md) consulta pedidos de venda,
 histórico, pagamentos, entregas e resumos de vendas em modo somente leitura.
 
-A skill [`mcp-products`](skills/mcp-products/SKILL.md) gerencia o cadastro de
+A skill [`moovin-products`](skills/moovin-products/SKILL.md) gerencia o cadastro de
 produtos e variações, os preços e promoções por SKU e o saldo de estoque de cada centro.
 
 A skill [moovin-hub](skills/moovin-hub/SKILL.md) gerencia canais e anúncios de

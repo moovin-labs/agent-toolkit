@@ -1,5 +1,5 @@
 ---
-name: mcp-products
+name: moovin-products
 description: >-
   Gerencia produtos, variações, preços e estoque na Moovin pelo MCP. Use para
   localizar ou cadastrar um produto, editar uma variação, consultar ou ajustar

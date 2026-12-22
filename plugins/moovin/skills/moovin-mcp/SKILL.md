@@ -17,7 +17,7 @@ Para consultar pedidos de venda, inclusive itens, histórico, pagamentos e entre
 use [moovin-orders](../moovin-orders/SKILL.md). Esse fluxo é somente de leitura.
 
 Para gerenciar o cadastro de produtos e variações, preços por SKU ou tabela e
-estoque por centro de distribuição, use [mcp-products](../mcp-products/SKILL.md).
+estoque por centro de distribuição, use [moovin-products](../moovin-products/SKILL.md).
 
 Para operar canais e anúncios de marketplace ou investigar a sincronização de
 um pedido com o canal, use [moovin-hub](../moovin-hub/SKILL.md).

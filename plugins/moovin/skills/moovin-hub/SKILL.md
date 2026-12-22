@@ -47,7 +47,7 @@ reconexão e falhas após uma escrita, siga [moovin-mcp](../moovin-mcp/SKILL.md)
 - `updateAnnouncementStock` altera o redutor de estoque de cada SKU do anúncio.
   Para reenviar o saldo da fonte ao canal, use `syncStock` com o `stock.id` da
   variação retornada por `getAnnouncementById`. Para alterar o saldo físico da
-  loja ou o preço de origem, siga [mcp-products](../mcp-products/SKILL.md).
+  loja ou o preço de origem, siga [moovin-products](../moovin-products/SKILL.md).
 
 ## Pedidos e diagnóstico de sincronização
 
